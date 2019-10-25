@@ -61,6 +61,14 @@ root 404 0.0 0.0 1508 420 ? Ss 01:05 0:00 /bin/sh /etc/init.d/nfc2http start
 root 407 0.0 0.3 5728 2436 ? S 01:05 0:00 sudo /home/osmc/0-nfc2http/nfc2http
 root 424 3.6 1.0 24112 8096 ? S 01:05 0:03 /home/osmc/0-nfc2http/nfc2http
 
+.kodi/userdata/autoexec.py
+Démarrage : http://kodi.wiki/view/Autoexec.py
+
+import xbmc
+xbmc.executebuiltin('XBMC.PlayMedia(plugin://plugin.audio.radio_de/station/4234)')
+
+http://kodi.wiki/view/List_of_built-in_functions
+
 ***
 
 ## EXT CONTROLS
@@ -76,11 +84,9 @@ keymap/Remote.xml
 https://github.com/bwssytems/ha-bridge/wiki/Kodi-volume-control
 https://www.jeedom.com/forum/viewtopic.php?t=30076
 
-
-
 ***
 
-## Web Interface 
+##Web Interface 
 
 Chorus
 https://github.com/jez500/chorus2
@@ -88,6 +94,10 @@ sftp://osmc@osmc.local/usr/share/kodi/addons/webinterface.default
 
 Smart Playsists : http://webcache.googleusercontent.com/search?q=cache:u4XAB4PxVzgJ:kodi.wiki/view/smart_playlists+&cd=1&hl=fr&ct=clnk&gl=fr&client=ubuntu
 
+##SKINS
+http://kodi.wiki/view/Skinning_Manual
+http://kodi.wiki/view/Animating_Your_Skin
+/home/pvincent/Programmation/Raspberry/Kodi/addons/screensaver.picture.slideshow/resources/skins/default/720p
 ***
 
 ## CONTENTS
@@ -113,8 +123,24 @@ Json to Jquery : http://www.mkyong.com/jquery/jquery-loop-over-json-string-each-
 ***
 
 ##MISC
-###Fonctions linéaires affines
+##Fonctions linéaires affines
 https://www.editions-petiteelisabeth.fr/calculs_fonctions_affines_1.php
 
-###Sorting methods
+##Sorting methods
 https://codedocs.xyz/AlwinEsch/kodi/group___list__of__sort__methods.html
+https://forum.kodi.tv/showthread.php?tid=167987&pid=1454037#pid1454037
+
+TV https://repo.cecchettosylvain.fr/zip/
+
+https://www.plex.tv/your-media/
+
+##Bluetooth
+* https://discourse.osmc.tv/t/testing-bluetooth-audio-streaming-a2dp/9116
+*BLUETOOTH
+https://discourse.osmc.tv/t/stream-audio-from-osmc-kodi-to-bluetooth-audio-device/7707
+
+sudo apt-get install bluez pulseaudio pulseaudio-module-bluetooth
+
+https://discourse.osmc.tv/t/testing-bluetooth-audio-streaming-a2dp/9116
+
+http://kodi.wiki/view/PulseAudio#Combined_Output_aka_dual_audio
