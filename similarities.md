@@ -16,3 +16,6 @@ http://musiclynx-api.herokuapp.com/musicbrainz/artist_search/Keith%20Jarrett
         SIMILAR MOODPLAY (works ?)
         http://musiclynx-api.herokuapp.com/artist/get_moodplay_artists/702d2b90-eef0-4354-b2c4-6366eba92b7f
 
+## Misc
+echonest
+everynoise
