@@ -6,8 +6,11 @@ http://kodi.wiki/view/JSON-RPC_API/Examples
 
 Built in Functions
 http://kodi.wiki/view/List_of_built-in_functions
+https://codedocs.xyz/xbmc/xbmc/
 
-### URLs
+### examples
+curl --header 'Content-Type: application/json' --data "{\"jsonrpc\":\"2.0\",\"id\":\"1\",\"method\": \"AudioLibrary.GetSongs\", \"params\": { \"limits\": {\"start\":0, \"end\":15},\"properties\": [ \"albumid\" ],\"filter\": { \"artist\": \"Serge Gainsbourg\" } }, \"id\": \"libSongs\"}" http://osmc.local/jsonrpc
+
 http://osmc.local/jsonrpc?request={"jsonrpc":"2.0","method":"Application.SetMute","params":{"mute":"toggle"},"id":1}
 
 http://osmc.local/jsonrpc?request={"jsonrpc":"2.0","id":"1","method":"Player.Open","params":{"item":{"file":"smb://freebox/disque%20dur/Musiques/0-Kids/Chanter%20en%20voiture/01.%20En%20route.ogg"}}}
@@ -54,13 +57,25 @@ break;
 sftp://osmc@osmc.local/home/osmc/.kodi/userdata/favourites.xml
 sftp://osmc@osmc.local/home/osmc/.kodi/userdata/sources.xml
 
-### LIRC
+root 404 0.0 0.0 1508 420 ? Ss 01:05 0:00 /bin/sh /etc/init.d/nfc2http start
+root 407 0.0 0.3 5728 2436 ? S 01:05 0:00 sudo /home/osmc/0-nfc2http/nfc2http
+root 424 3.6 1.0 24112 8096 ? S 01:05 0:03 /home/osmc/0-nfc2http/nfc2http
+
+***
+
+## EXT CONTROLS
+## Lirc
 userdata
 LircMap.xml
 keymap/Remote.xml
 
 <remotedelay>10</remotedelay>
 <remoterepeat>800</remoterepeat>
+
+## Bridging Google Home KODI
+https://github.com/bwssytems/ha-bridge/wiki/Kodi-volume-control
+https://www.jeedom.com/forum/viewtopic.php?t=30076
+
 
 
 ***
@@ -94,3 +109,12 @@ https://github.com/IronSummitMedia/startbootstrap-thumbnail-gallery
 
 DVPT
 Json to Jquery : http://www.mkyong.com/jquery/jquery-loop-over-json-string-each-example/
+
+***
+
+##MISC
+###Fonctions linéaires affines
+https://www.editions-petiteelisabeth.fr/calculs_fonctions_affines_1.php
+
+###Sorting methods
+https://codedocs.xyz/AlwinEsch/kodi/group___list__of__sort__methods.html
