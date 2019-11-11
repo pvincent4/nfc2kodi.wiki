@@ -8,6 +8,9 @@ Built in Functions
 http://kodi.wiki/view/List_of_built-in_functions
 https://codedocs.xyz/xbmc/xbmc/
 
+### song structure
+https://kodi.wiki/view/JSON-RPC_API/v9#List.Fields.All
+
 ### examples
 curl --header 'Content-Type: application/json' --data "{\"jsonrpc\":\"2.0\",\"id\":\"1\",\"method\": \"AudioLibrary.GetSongs\", \"params\": { \"limits\": {\"start\":0, \"end\":15},\"properties\": [ \"albumid\" ],\"filter\": { \"artist\": \"Serge Gainsbourg\" } }, \"id\": \"libSongs\"}" http://osmc.local/jsonrpc
 
