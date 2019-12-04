@@ -14,6 +14,8 @@ https://kodi.wiki/view/JSON-RPC_API/v9#List.Fields.All
 ### examples
 curl --header 'Content-Type: application/json' --data "{\"jsonrpc\":\"2.0\",\"id\":\"1\",\"method\": \"AudioLibrary.GetSongs\", \"params\": { \"limits\": {\"start\":0, \"end\":15},\"properties\": [ \"albumid\" ],\"filter\": { \"artist\": \"Serge Gainsbourg\" } }, \"id\": \"libSongs\"}" http://osmc.local/jsonrpc
 
+curl --header 'Content-Type: application/json' --data "{\"jsonrpc\":\"2.0\",\"id\":\"1\",\"method\": \"Player.Open\", \"params\": { \"item\":{\"file\":\"plugin://plugin.video.youtube/play/%3Fplaylist_id%3DLL4PasDd25MXqlXBogBw9CAg%26order%3Ddefault\"}}\" http://osmc.local/jsonrpc
+
 http://osmc.local/jsonrpc?request={"jsonrpc":"2.0","method":"Application.SetMute","params":{"mute":"toggle"},"id":1}
 
 http://osmc.local/jsonrpc?request={"jsonrpc":"2.0","id":"1","method":"Player.Open","params":{"item":{"file":"smb://freebox/disque%20dur/Musiques/0-Kids/Chanter%20en%20voiture/01.%20En%20route.ogg"}}}
